@@ -1,0 +1,96 @@
+*{
+    margin:0 auto;
+    padding:0px;
+    font-family: Arial, sans-serif; 
+}
+body{
+    background-image: url('img/22.jpeg');
+    background-size: cover;
+}
+/* --------------يتطبق على الكل------------------------------------------------------------- */
+div{
+    width: 1000px;
+}
+/* ---------------------------------------عرض للديف عشان اخلي العناصر اللي جواه تتوسطن---------------------------------------------------- */
+ul{
+    list-style: none;
+    background-image: url('img/55.jpeg');
+    background-size: contain;
+    padding: -5px;
+}
+
+li{
+   padding:30px;
+   text-align: center;
+  
+}
+
+a{
+   
+    text-decoration: none;
+    color: aliceblue ;
+    font-size: large ;
+    font-weight: bold ;
+   
+}
+/* ---------------------------------جزء شريط التنقل---------------------------------- */
+main {
+    
+    display: flex ;    
+    gap: 50px;
+}
+
+/* ---------------------------------main جزء ال ------------------------------------------*/
+
+h1,h4{
+ text-align: center;
+ color: rgb(255, 250, 251);
+ font-size: 20px;
+}
+/*------------------------------------جزء الخط--------------------------------------*/
+
+.S{
+    font-size: small;
+    font-weight: 100;
+    color: rgb(255, 252, 252);
+    border: 2px solid rgb(207, 17, 90) ;
+    border-radius: 15px  15px ;
+    margin-top: 50px;
+    padding: 10px;
+   margin-left: -10px;
+}
+
+a:hover{
+    background-color: rgb(255, 0, 76);
+}
+/*------------------------------------------ دا جزء الزر ------------------------------------*/
+
+img{
+    margin: 40px;
+    border-radius: 50%;
+    
+}
+img:hover{
+    transform: scale(0.7);
+    box-shadow: 0px 0px 0px 4px aqua;
+}
+
+
+figcaption {
+    text-align: center;
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+p{
+    margin: 10px;
+    color: aliceblue;
+    font-style: italic;
+     font-family: 'Times New Roman', Times, serif;
+}
+.cent{
+    background-color: rgb(241, 139, 160);
+    border: 1px solid salmon;
+    border-radius: 15px;
+    padding: 20px;
+}
